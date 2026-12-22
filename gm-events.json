@@ -1,9 +1,9 @@
 {
  "plugin": "gm-events",
- "version": "0.11.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-events-0.11.0/gm-events-0.11.0.zip",
+ "version": "0.12.0",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-events-0.12.0/gm-events-0.12.0.zip",
  "requires": "6.5",
  "requires_php": "8.0",
  "published": "2026-12-22",
- "changes": "## 0.11.0\n\n- GM Events now updates through WordPress's own Plugins screen. Fixes and additions install\n  themselves unless that is switched off under GM Events › Settings › Updates; a release that\n  changes the first version number always waits for someone to press \"Update now\".\n- Settings › Updates and `wp gm-events doctor` show the installed version, the newest release and\n  whether updates install themselves.\n- A preview site is recognised only when it says so (`GM_PREVIEW_SLOT`, or the `gmev_is_live`\n  filter), never by its web address.\n- An event page's registration is now the booking plugin's own card, at the top of the page beside\n  the date: places left, the price and one button in the site's register wording. The separate\n  registration section at the foot of the page is gone (so is its style name, `alt`). Events with\n  nothing to book say why in that place, in wording the site can change."
+ "changes": "## 0.12.0\n\n- Event lists and cards are in the order of the dates they show: a course already under way is\n  placed by its next class, not by its first. With a number of events set, the soonest dates\n  shown are the ones kept.\n- An event with nothing to book can say nothing at the top of its page (Settings › Events with\n  nothing to book), and two tags set per event: one for events booked elsewhere, with its own\n  wording, and one for no line at all.\n- A link to the next event of a kind: /events/next/<kind>/ opens the next one, or the events list\n  showing that kind when none is coming up."
 }
