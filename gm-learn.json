@@ -1,9 +1,9 @@
 {
  "plugin": "gm-learn",
- "version": "0.17.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-learn-0.17.0/gm-learn-0.17.0.zip",
+ "version": "0.17.1",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-learn-0.17.1/gm-learn-0.17.1.zip",
  "requires": "6.4",
  "requires_php": "8.0",
  "published": "2026-12-22",
- "changes": "## 0.17.0\n\n- The plugin is now GM Learn, in the folder `gm-learn`. A site running the earlier copy moves once by hand: install GM Learn, then deactivate the earlier copy. Nothing stored changes.\n- Updates now come from GoodMinded's public release list.\n- The preview mode no longer includes any built-in people: a preview's people come from the site's own programme file.\n- A site says it is a preview with the `GM_PREVIEW_SLOT` constant or the `gmt_is_live` filter.\n- The command is `wp gm-learn`. `wp gm-training` still works."
+ "changes": "## 0.17.1\n\n- Clearer description of the plugin on the Plugins screen.\n- No change to courses, lessons, training or anything a site has stored."
 }
