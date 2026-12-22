@@ -1,9 +1,9 @@
 {
  "plugin": "gm-library",
- "version": "0.8.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-library-0.8.0/gm-library-0.8.0.zip",
+ "version": "0.8.1",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-library-0.8.1/gm-library-0.8.1.zip",
  "requires": "6.4",
  "requires_php": "8.0",
  "published": "2026-12-22",
- "changes": "## 0.8.0\n\n- Updates now come from GoodMinded's public release list.\n- A site says it is a preview only with the `GM_PREVIEW_SLOT` constant or the `gmlib_is_live` filter, never by its web address.\n- The download holds only what a site needs, with a short readme."
+ "changes": "## 0.8.1\n\n- The library's look loads after the theme's own styles again, as it did before 0.6.0, so a theme or block plugin that resets spacing no longer removes the library's own spacing."
 }
