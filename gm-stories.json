@@ -1,0 +1,9 @@
+{
+ "plugin": "gm-stories",
+ "version": "0.1.0",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.1.0/gm-stories-0.1.0.zip",
+ "requires": "6.5",
+ "requires_php": "8.0",
+ "published": "2026-12-24",
+ "changes": "## 0.1.0\n\nFirst version. Record people's stories, prepare them, and show them only after the storyteller has said yes to the finished version. They can withdraw at any time.\nIncludes story booths, collecting without a connection, exhibits with printed QR codes, notes to storytellers, copies for an archive, and a kit for story days. Have a lawyer read the permission wording before you record a real story.\nOther plugins can show an approved story in their own way, and lose it the moment it is withdrawn."
+}
