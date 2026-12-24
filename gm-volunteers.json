@@ -1,0 +1,9 @@
+{
+ "plugin": "gm-volunteers",
+ "version": "0.6.0",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-volunteers-0.6.0/gm-volunteers-0.6.0.zip",
+ "requires": "6.5",
+ "requires_php": "8.0",
+ "published": "2026-12-24",
+ "changes": "## 0.6.0\n\nWhen something a position requires, such as a license, is about to run out, the volunteer and staff are both told: by email up to 30 days ahead and again in the last week, and on their screens. It says which check, the last day, and what happens after it.\n\nA position can list things that must be checked before someone starts. Until each is ticked, and once one expires, that person can't be approved for the position or be on its dates. Other positions are not affected.\n\nAlso: nobody can hold two dates at once, staff see what needs attention, a summary block for an office page, and a simpler screen for adding a position."
+}
