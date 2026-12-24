@@ -1,9 +1,9 @@
 {
  "plugin": "gm-stories",
- "version": "0.1.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.1.0/gm-stories-0.1.0.zip",
+ "version": "0.2.3",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.2.3/gm-stories-0.2.3.zip",
  "requires": "6.5",
  "requires_php": "8.0",
  "published": "2026-12-24",
- "changes": "## 0.1.0\n\nFirst version. Record people's stories, prepare them, and show them only after the storyteller has said yes to the finished version. They can withdraw at any time.\nIncludes story booths, collecting without a connection, exhibits with printed QR codes, notes to storytellers, copies for an archive, and a kit for story days. Have a lawyer read the permission wording before you record a real story.\nOther plugins can show an approved story in their own way, and lose it the moment it is withdrawn."
+ "changes": "## 0.2.3\n\n- A name in one story can lead to another person's story, when both agree.\n- A separate permission for a picture of the storyteller. Off until you switch it on; have a lawyer read its wording.\n- A line about who the storyteller is.\n- One-minute stories, with a ring that fills slowly.\n- A link that starts a story from another page and brings the storyteller back.\n- Storytellers see their story where it will be shown before they say yes, and can check that it is gone after taking it back.\n- The link for withdrawing or changing a story already knows which story it is.\n- Storytellers can choose the line their story begins with.\n- First times for the lines come from the pauses. Even loudness, and quiet ends trimmed, for new recordings.\n\nStories already approved stay approved."
 }
