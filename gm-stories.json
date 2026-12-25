@@ -1,9 +1,9 @@
 {
  "plugin": "gm-stories",
- "version": "0.2.4",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.2.4/gm-stories-0.2.4.zip",
+ "version": "0.3.0",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.3.0/gm-stories-0.3.0.zip",
  "requires": "6.5",
  "requires_php": "8.0",
  "published": "2026-12-25",
- "changes": "## 0.2.4\n\n- The recorder's page now shows your site's icon, in the browser tab and when it is saved to a phone's home screen."
+ "changes": "## 0.3.0\n\n**Editing now happens in your own audio software.** The tools for cutting, covering a word, loudness and choosing a first line are gone. Download the recording with the storyteller's notes, edit it, and add the finished file. GM Stories asks whoever took a copy to delete it afterwards. Stories already cut stay exactly as they were approved.\n\nThe agreement to record now also says that an editor may get a copy. Read it under GM Stories › Wording, and have your lawyer look.\n\nFour new parts start switched off. Choose them under GM Stories › Settings.\n\n- **Proof of who is asking:** staff sign in with a second step, and storytellers get a one-time code. Nobody can approve, withdraw or delete a story in a storyteller's name.\n- **A panel and separate roles:** a lead, editors, a panel, a town partner. A story goes public only when the storyteller and the panel have both said yes to the same version.\n- **Deleting on time:** stories no longer in use, and full recordings, are deleted after the periods you choose, never without two warnings first.\n- **Full recording for an archive:** with the storyteller's separate yes, a named archive can collect it before it is deleted."
 }
