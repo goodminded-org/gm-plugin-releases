@@ -1,9 +1,9 @@
 {
  "plugin": "gm-stories",
- "version": "0.2.3",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.2.3/gm-stories-0.2.3.zip",
+ "version": "0.2.4",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.2.4/gm-stories-0.2.4.zip",
  "requires": "6.5",
  "requires_php": "8.0",
- "published": "2026-12-24",
- "changes": "## 0.2.3\n\n- A name in one story can lead to another person's story, when both agree.\n- A separate permission for a picture of the storyteller. Off until you switch it on; have a lawyer read its wording.\n- A line about who the storyteller is.\n- One-minute stories, with a ring that fills slowly.\n- A link that starts a story from another page and brings the storyteller back.\n- Storytellers see their story where it will be shown before they say yes, and can check that it is gone after taking it back.\n- The link for withdrawing or changing a story already knows which story it is.\n- Storytellers can choose the line their story begins with.\n- First times for the lines come from the pauses. Even loudness, and quiet ends trimmed, for new recordings.\n\nStories already approved stay approved."
+ "published": "2026-12-25",
+ "changes": "## 0.2.4\n\n- The recorder's page now shows your site's icon, in the browser tab and when it is saved to a phone's home screen."
 }
