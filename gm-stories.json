@@ -1,9 +1,9 @@
 {
  "plugin": "gm-stories",
- "version": "0.3.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.3.0/gm-stories-0.3.0.zip",
+ "version": "0.3.1",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.3.1/gm-stories-0.3.1.zip",
  "requires": "6.5",
  "requires_php": "8.0",
- "published": "2026-12-25",
- "changes": "## 0.3.0\n\n**Editing now happens in your own audio software.** The tools for cutting, covering a word, loudness and choosing a first line are gone. Download the recording with the storyteller's notes, edit it, and add the finished file. GM Stories asks whoever took a copy to delete it afterwards. Stories already cut stay exactly as they were approved.\n\nThe agreement to record now also says that an editor may get a copy. Read it under GM Stories › Wording, and have your lawyer look.\n\nFour new parts start switched off. Choose them under GM Stories › Settings.\n\n- **Proof of who is asking:** staff sign in with a second step, and storytellers get a one-time code. Nobody can approve, withdraw or delete a story in a storyteller's name.\n- **A panel and separate roles:** a lead, editors, a panel, a town partner. A story goes public only when the storyteller and the panel have both said yes to the same version.\n- **Deleting on time:** stories no longer in use, and full recordings, are deleted after the periods you choose, never without two warnings first.\n- **Full recording for an archive:** with the storyteller's separate yes, a named archive can collect it before it is deleted."
+ "published": "2026-12-26",
+ "changes": "## 0.3.1\n\nFor sites that use \"Proof of who is asking\" or \"A panel and separate roles\". Deleting or withdrawing a story for someone who has lost their way in now takes two leads. The webmaster can no longer confirm it. If there is only one lead, GM Stories asks you to invite a second.\n\nA storyteller who has lost their email, and was confirmed in person by two people, can now delete everything straight away, without a code to the old address."
 }
