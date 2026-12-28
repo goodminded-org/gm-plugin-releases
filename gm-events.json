@@ -1,9 +1,9 @@
 {
  "plugin": "gm-events",
- "version": "0.13.0",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-events-0.13.0/gm-events-0.13.0.zip",
+ "version": "0.14.0",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-events-0.14.0/gm-events-0.14.0.zip",
  "requires": "6.5",
  "requires_php": "8.0",
- "published": "2026-12-23",
- "changes": "## 0.13.0\n\n- Register on an event page opens the booking pop-up on its first question (tickets, or your\n  details), with the event's name and date at the top, instead of a screen repeating the page.\n  It is a setting (GM Events › Settings › Register), on to start with; if the booking plugin ever\n  changes so this cannot be done, its own screen shows as before.\n- With it on, an event with several dates lists every date on its page."
+ "published": "2026-12-28",
+ "changes": "## 0.14.0\n\nNew, and off until a site turns it on:\n\n- The events calendar can mark series (\"3 of 16\") and recurring gatherings, show weeks off with\n  their reason, list each month's dates under it, use short names, and step month by month with\n  Earlier and Later.\n- A \"Year at a glance\" block and an \"Event dates\" block for one event.\n- Weeks off are read from one sentence in the event's description, for example\n  \"No meeting March 10 (Eid al-Fitr).\"\n- `[gm_events_when event=\"…\"]` writes an event's schedule in a sentence.\n- Short names and links to the site's own page for each event (Settings).\n- Fix: an event on the same day each month is called monthly."
 }
