@@ -1,9 +1,9 @@
 {
  "plugin": "gm-stories",
- "version": "0.3.1",
- "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.3.1/gm-stories-0.3.1.zip",
+ "version": "0.3.2",
+ "package": "https://github.com/goodminded-org/gm-plugin-releases/releases/download/gm-stories-0.3.2/gm-stories-0.3.2.zip",
  "requires": "6.5",
  "requires_php": "8.0",
- "published": "2026-12-26",
- "changes": "## 0.3.1\n\nFor sites that use \"Proof of who is asking\" or \"A panel and separate roles\". Deleting or withdrawing a story for someone who has lost their way in now takes two leads. The webmaster can no longer confirm it. If there is only one lead, GM Stories asks you to invite a second.\n\nA storyteller who has lost their email, and was confirmed in person by two people, can now delete everything straight away, without a code to the old address."
+ "published": "2026-12-28",
+ "changes": "## 0.3.2\n\nFor sites that don't use QR codes for each story. When you switch off \"QR codes and exhibits\" in Settings, GM Stories no longer makes the page behind those codes, and no longer asks storytellers about \"Exhibits, QR codes and events\".\n\nWhat storytellers already agreed to stays as it is. If you show stories at exhibits or events, leave that part on. Nothing changes for sites that do."
 }
